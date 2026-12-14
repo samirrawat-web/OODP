@@ -1,0 +1,28 @@
+package Week2;
+
+interface Q11Readable {
+    void read();
+}
+
+interface Q11Writable {
+    void write();
+}
+
+class Q11Book implements Q11Readable, Q11Writable {
+    public void read() {
+        System.out.println("Reading a book");
+    }
+
+    public void write() {
+        System.out.println("Writing a book");
+    }
+}
+
+public class Qn11 {
+    public static void main(String[] args) {
+        Q11Book book1 = new Q11Book();
+
+        book1.read();
+        book1.write();
+    }
+}
